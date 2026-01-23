@@ -7,7 +7,7 @@ from groq import Groq
 
 
 # TEMPEL API KEY GROQ ANDA DI SINI (gsk_...)
-MY_GROQ_KEY = ""
+MY_GROQ_KEY = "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"
 
 
 # 1. KONFIGURASI HALAMAN
@@ -220,4 +220,5 @@ with tab2:
                     st.markdown(response_text)
                 
                 # Simpan pesan AI
+
                 st.session_state.messages.append({"role": "assistant", "content": response_text})
